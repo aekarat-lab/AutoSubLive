@@ -1,0 +1,25 @@
+# AutoSubLive — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Audio capture (WASAPI loopback on Windows)
+pyaudiowpatch
+
+# Speech-to-text (faster-whisper uses CTranslate2, not PyTorch)
+faster-whisper
+
+# Translation (local Ollama — no API key needed)
+# Install Ollama from: https://ollama.com
+# Then pull a model: ollama pull gemma2
+ollama>=0.6.0
+
+# Google Gemini API
+google-genai>=0.1.0
+
+# Numerical processing
+numpy
+
+# GUI
+customtkinter
+
+# (Optional) If you want GPU acceleration for Whisper, also install:
+# pip install nvidia-cublas-cu12 nvidia-cudnn-cu12 ctranslate2
